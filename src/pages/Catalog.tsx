@@ -4,6 +4,7 @@ import { SEO } from "../components/SEO";
 import { SchemaMarkup } from "../components/SchemaMarkup";
 import { ProductCard } from "../components/ProductCard";
 import { products } from "../data";
+import { whatsappUrl } from "../whatsapp";
 
 export function Catalog() {
   const [selectedEvent, setSelectedEvent] = useState("todos");
@@ -89,7 +90,7 @@ export function Catalog() {
             </div>
             <div className="flex flex-col sm:flex-row gap-3 w-full md:w-auto shrink-0 justify-center">
               <a
-                href="https://wa.me/message/LBWHWZBR3OQ3G1"
+                href={whatsappUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center gap-2 bg-whatsapp-green hover:bg-whatsapp-dark text-white px-5 py-3 rounded-xl text-xs font-bold uppercase tracking-wider font-sans transition-all duration-300 shadow-sm cursor-pointer"

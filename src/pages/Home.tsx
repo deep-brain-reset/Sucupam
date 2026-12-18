@@ -6,6 +6,7 @@ import { SocialShare } from "../components/SocialShare";
 import { ProductCard } from "../components/ProductCard";
 import { products, blogPosts } from "../data";
 import { Sparkles, MessageCircle, ArrowRight, Heart, Calendar, Star, CheckCircle, Package, Send, HelpCircle, ChevronRight } from "lucide-react";
+import { whatsappUrl } from "../whatsapp";
 
 export function Home() {
   const [activeCategory, setActiveCategory] = useState("todos");
@@ -47,7 +48,7 @@ export function Home() {
       a: "Generalmente, solicitamos un plazo de entre 15 y 30 días de anticipación según la complejidad y el volumen del encargo. No obstante, te sugerimos consultarnos con mayor tiempo para asegurar un lugar prioritario en nuestra agenda artesanal."
     },
     {
-      q: "¿Pueden hacer designs exclusivos?",
+      q: "¿Pueden hacer diseños exclusivos?",
       a: "Sí, nos encanta co-crear. Podés enviarnos las ideas o tarjetas digitales que ya tengas listas para tu evento y nuestro taller adaptará el diseño a los souvenirs para lograr una armonía e identidad de marca visual perfecta."
     },
     {
@@ -228,7 +229,7 @@ export function Home() {
                   </Link>
 
                   <a
-                    href="https://wa.me/message/LBWHWZBR3OQ3G1?text=Hola!%20Deseo%20hacer%20una%20consulta%20por%20un%20pedido%20de%20souvenirs%20personalizados."
+                    href={whatsappUrl("Hola! Deseo hacer una consulta por un pedido de souvenirs personalizados.")}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4.5 bg-white border border-brand-primary/40 text-brand-dark hover:bg-brand-accent/40 rounded-2xl font-bold tracking-wider text-xs uppercase shadow-sm transition-all duration-300 hover:scale-[1.02]"

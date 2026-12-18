@@ -6,6 +6,7 @@ import { SchemaMarkup } from "../components/SchemaMarkup";
 import { ProductCard } from "../components/ProductCard";
 import { products } from "../data";
 import { ProductGallery } from "../components/ProductGallery";
+import { whatsappUrl } from "../whatsapp";
 
 export function ProductDetail() {
   const { productSlug } = useParams<{ productSlug: string }>();
@@ -84,10 +85,9 @@ export function ProductDetail() {
 
   const features = getFeatures(product.slug);
 
-  const whatsappMessage = encodeURIComponent(
+  const whatsappLink = whatsappUrl(
     `Hola Sucupam! Deseo consultar presupuesto y detalles para personalizar el producto "${product.name}" para un evento.`
   );
-  const whatsappLink = `https://wa.me/message/LBWHWZBR3OQ3G1?text=${whatsappMessage}`;
 
   return (
     <>

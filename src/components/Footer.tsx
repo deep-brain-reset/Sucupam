@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { MapPin, Mail, Star } from "lucide-react";
+import { whatsappUrl } from "../whatsapp";
 
 export function Footer() {
   return (
@@ -48,7 +49,7 @@ export function Footer() {
                 />
               </a>
               <a
-                href="https://wa.me/message/LBWHWZBR3OQ3G1"
+                href={whatsappUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-gray-400 hover:text-brand-gold transition-colors"
@@ -220,9 +221,6 @@ export function Footer() {
         <div className="border-t border-white/5 pt-12 text-center">
           <p className="text-[10px] uppercase tracking-widest text-gray-600">
             © {new Date().getFullYear()} SUCUPAM — MOMENTOS INOLVIDABLES. TODOS LOS DERECHOS RESERVADOS.
-          </p>
-          <p className="mt-4 text-[9px] uppercase tracking-[0.18em] text-gray-700 select-none">
-            SEO & AIO Optimized for Modern Search Paradigms
           </p>
         </div>
       </div>

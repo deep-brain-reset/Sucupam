@@ -5,6 +5,7 @@ import { SchemaMarkup } from "../components/SchemaMarkup";
 import { ProductCard } from "../components/ProductCard";
 import { products } from "../data";
 import { HelpCircle } from "lucide-react";
+import { whatsappUrl } from "../whatsapp";
 
 interface SeoLandingProps {
   path: string;
@@ -251,7 +252,7 @@ export function SeoLanding({
               Contanos el tipo de evento, la cantidad aproximada y el estilo que buscás para recibir una propuesta personalizada.
             </p>
             <a
-              href="https://wa.me/message/LBWHWZBR3OQ3G1"
+              href={whatsappUrl()}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center rounded-2xl bg-[#25D366] px-8 py-4 text-[10px] font-bold uppercase tracking-widest text-white transition-transform hover:scale-[1.01]"

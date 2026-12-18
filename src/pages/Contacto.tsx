@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Mail, MessageCircle, MapPin, Send } from "lucide-react";
 import { SEO } from "../components/SEO";
+import { whatsappUrl } from "../whatsapp";
 
 export function Contacto() {
   const [formData, setFormData] = useState({
@@ -15,26 +16,32 @@ export function Contacto() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     
-    // Format the email subject and body with the user's detailed input
-    const subject = encodeURIComponent(`Consulta de Souvenirs - ${formData.name}`);
-    const body = encodeURIComponent(
-      `Nombre Completo: ${formData.name}\n` +
-      `Email de contacto: ${formData.email}\n` +
+    // Antes se abría un mailto: hacia hotmail, que en muchos celulares no hace nada si no hay
+    // una app de correo configurada. Ahora la consulta se arma como mensaje de WhatsApp,
+    // que es el canal donde Sucupam cotiza, con todos los datos del formulario.
+    const eventLabels: Record<string, string> = {
+      boda: "Boda / Casamiento",
+      "15anos": "Fiesta de 15 años",
+      bautismo: "Bautismo",
+      babyshower: "Baby shower",
+      corporativo: "Corporativo / Empresa",
+      otro: "Otro",
+    };
+    const text =
+      `Hola Sucupam! Quiero pedir una cotización.\n` +
+      `Nombre: ${formData.name}\n` +
+      `Mail: ${formData.email}\n` +
       `Fecha aproximada del evento: ${formData.eventDate}\n` +
-      `Tipo de Evento: ${formData.eventType.toUpperCase()}\n\n` +
-      `Detalles y Cantidad Estimada:\n${formData.message}`
-    );
-    
-    // Trigger local email client mailto protocol to send the details
-    window.location.href = `mailto:sucupam@hotmail.com?subject=${subject}&body=${body}`;
-    
+      `Tipo de evento: ${eventLabels[formData.eventType] ?? formData.eventType}\n` +
+      `Detalles y cantidad estimada: ${formData.message}`;
+    window.open(whatsappUrl(text), "_blank", "noopener,noreferrer");
+
     setSubmitted(true);
   };
 
-  const whatsappMessage = encodeURIComponent(
+  const whatsappLink = whatsappUrl(
     `Hola Sucupam! Me interesa recibir asesoramiento personalizado para mi evento.`
   );
-  const whatsappLink = `https://wa.me/message/LBWHWZBR3OQ3G1?text=${whatsappMessage}`;
 
   return (
     <>
@@ -112,9 +119,9 @@ export function Contacto() {
                   <div className="h-14 w-14 bg-brand-gold/10 text-brand-gold rounded-full flex items-center justify-center mx-auto mb-6">
                     <Send className="w-6 h-6" />
                   </div>
-                  <h3 className="font-serif text-3xl text-brand-ink mb-3">¡Consulta Enviada!</h3>
+                  <h3 className="font-serif text-3xl text-brand-ink mb-3">¡Tu consulta está lista!</h3>
                   <p className="text-gray-500 max-w-sm mx-auto leading-relaxed text-sm">
-                    Hemos recibido tus detalles. Un asesor de nuestro atelier se pondrá en contacto a la brevedad para enviarte una propuesta personalizada.
+                    Abrimos WhatsApp con tu consulta escrita. Tocá Enviar en WhatsApp para que nos llegue y te respondemos con una propuesta personalizada.
                   </p>
                   <button
                     onClick={() => setSubmitted(false)}
@@ -209,7 +216,7 @@ export function Contacto() {
                     type="submit"
                     className="w-full bg-brand-ink hover:bg-brand-gold text-white font-bold py-4 rounded-xl uppercase text-xs tracking-widest transition-colors cursor-pointer"
                   >
-                    Enviar solicitud de cotización
+                    Enviar consulta por WhatsApp
                   </button>
                 </form>
               )}

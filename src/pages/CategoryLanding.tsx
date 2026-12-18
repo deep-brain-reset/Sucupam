@@ -6,6 +6,7 @@ import { ProductCard } from "../components/ProductCard";
 import { categoryCustomContent } from "../categoryContent";
 import { products, Product, landingBody, landingFaqs } from "../data";
 import { HelpCircle, Sparkles, User, Calendar, ShieldCheck, Heart } from "lucide-react";
+import { whatsappUrl } from "../whatsapp";
 
 interface CategoryLandingProps {
   slug: string;
@@ -295,7 +296,7 @@ export function CategoryLanding({
             </p>
             <a
               id={`cta-whatsapp-${slug}`}
-              href="https://wa.me/message/LBWHWZBR3OQ3G1"
+              href={whatsappUrl()}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center bg-[#25D366] hover:bg-[#128C7E] text-white px-8 py-4.5 rounded-2xl uppercase text-[10px] tracking-widest font-bold transition-all shadow-md cursor-pointer hover:scale-[1.01]"

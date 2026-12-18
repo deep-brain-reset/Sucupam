@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, Eye, X, Sparkles, Heart, Palette, MessageCircle } from "lucide-react";
 import { Product } from "../data";
+import { whatsappUrl } from "../whatsapp";
 
 interface ProductCardProps {
   product: Product;
@@ -50,10 +51,9 @@ export function ProductCard({ product }: ProductCardProps) {
 
   const badges = getBadges(product.slug);
 
-  const whatsappMessage = encodeURIComponent(
+  const whatsappLink = whatsappUrl(
     `Hola! Vi el producto "${product.name}" en tu catálogo y me encantaría consultar por un pedido personalizado para mi evento.`
   );
-  const whatsappLink = `https://wa.me/message/LBWHWZBR3OQ3G1?text=${whatsappMessage}`;
 
   return (
     <>

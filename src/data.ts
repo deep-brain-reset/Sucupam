@@ -123,7 +123,7 @@ Usos: Ideales para bodas al aire libre, ceremonias en iglesias, eventos nocturno
     category: "Valijitas",
     categorySlug: "valijitas",
     eventCategories: ["bautismos", "baby-shower", "15-anos"],
-    shortDescription: "El souvenir perfecto para any ocasión. Un recuerdo original y práctico, ideal para kits anti-resaca o regalos temáticos.",
+    shortDescription: "El souvenir perfecto para cualquier ocasión. Un recuerdo original y práctico, ideal para kits anti-resaca o regalos temáticos.",
     longDescription: `El Souvenir Perfecto para Cualquier Ocasión!
 Un recuerdo original, divertido y práctico que se adapta a cualquier evento. Esta valijita es la solución ideal para crear kits temáticos y regalos memorables, añadiendo un toque completamente personalizable a tu celebración.
 

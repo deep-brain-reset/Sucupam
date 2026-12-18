@@ -1,5 +1,6 @@
 import { MessageSquare, Instagram, ExternalLink } from "lucide-react";
 import { SEO } from "../components/SEO";
+import { whatsappUrl } from "../whatsapp";
 
 export function Prensa() {
   return (
@@ -74,7 +75,7 @@ export function Prensa() {
 
             {/* Contact Card */}
             <a
-              href="https://wa.me/message/LBWHWZBR3OQ3G1"
+              href={whatsappUrl()}
               target="_blank"
               rel="noopener noreferrer"
               className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-lg transition-all duration-300 group flex flex-col justify-between"
