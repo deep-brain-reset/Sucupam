@@ -86,7 +86,7 @@ export function ProductDetail() {
   const features = getFeatures(product.slug);
 
   const whatsappLink = whatsappUrl(
-    `Hola Sucupam! Deseo consultar presupuesto y detalles para personalizar el producto "${product.name}" para un evento.`
+    `Hola Sucupam! Quiero consultar por este producto: "${product.name}" (https://sucupam.com/producto/${product.slug}). ¿Me pasan precio y mínimo para mi evento?`
   );
 
   return (

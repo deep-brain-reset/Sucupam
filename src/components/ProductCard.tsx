@@ -52,7 +52,7 @@ export function ProductCard({ product }: ProductCardProps) {
   const badges = getBadges(product.slug);
 
   const whatsappLink = whatsappUrl(
-    `Hola! Vi el producto "${product.name}" en tu catálogo y me encantaría consultar por un pedido personalizado para mi evento.`
+    `Hola Sucupam! Quiero consultar por este producto: "${product.name}" (https://sucupam.com/producto/${product.slug}). ¿Me pasan precio y mínimo para mi evento?`
   );
 
   return (
