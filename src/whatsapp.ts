@@ -7,3 +7,10 @@ export function whatsappUrl(text?: string): string {
   const base = `https://wa.me/${WHATSAPP_NUMBER}`;
   return text ? `${base}?text=${encodeURIComponent(text)}` : base;
 }
+
+/** Mensaje armado para consultar por un producto o una colección: deja huecos para cantidad y fecha. */
+export function productInquiryText(name: string, url: string): string {
+  // Los nombres de producto están en mayúsculas en el catálogo; en el mensaje se leen mejor normales.
+  const label = name === name.toUpperCase() ? name.charAt(0) + name.slice(1).toLowerCase() : name;
+  return `Hola Sucupam! Vi "${label}" en la web (${url}). Quisiera consultar presupuesto. Necesitaría aproximadamente ___ unidades para el día ___.`;
+}

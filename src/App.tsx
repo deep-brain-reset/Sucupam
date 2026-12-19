@@ -212,16 +212,16 @@ export function AppContent() {
               element={
                 <SeoLanding
                   path="/abanicos-personalizados"
-                  h1="Abanicos personalizados"
-                  title="Abanicos personalizados"
-                  description="Abanicos personalizados souvenir y abanicos souvenir personalizados para bodas, cumpleaños y 15 años. Diseños de papel y tipo paleta a medida en Argentina."
+                  h1="Abanicos personalizados para eventos"
+                  title="Abanicos personalizados para casamientos y 15 | Sucupam"
+                  description="Abanicos de papel y tipo paleta personalizados con nombres y fecha para casamientos, 15 años y comuniones. Envíos a todo el país. Consultá por WhatsApp."
                   heroImage="https://i.ibb.co/NnJdmmKq/1762114158184.jpg"
                   intro="Abanicos personalizados para souvenirs: modelos de papel y tipo paleta con diseño a medida para casamientos, cumpleaños, fiestas de 15 y eventos corporativos."
                   paragraphs={[
                     "Los abanicos personalizados de papel son un souvenir funcional para celebraciones en días cálidos y eventos al aire libre. En Sucupam se personalizan con nombres, fechas, colores, textos y detalles visuales elegidos para cada ocasión.",
                     "La colección incluye abanicos de papel de alto gramaje y abanicos tipo paleta con mango de madera. Pueden utilizarse en casamientos, cumpleaños, fiestas de 15, comuniones y eventos empresariales, manteniendo una estética coordinada con la papelería y la ambientación.",
                     "Además de servir como recuerdo, los abanicos pueden incorporar información útil del evento, mensajes de agradecimiento o piezas gráficas que refuercen la identidad de la celebración.",
-                    "Si buscás abanicos personalizados souvenir, abanicos souvenir personalizados o simplemente abanicos personalizados, podés elegir el formato y coordinar nombres, fecha, colores y diseño con la temática de tu celebración. Consultanos por cantidades, opciones y tiempos de preparación.",
+                    "Para pedir tu presupuesto, contanos por WhatsApp qué modelo te gusta (papel o paleta), la cantidad aproximada, la fecha del evento y los textos que querés incluir. Con eso te pasamos opciones, precio y tiempos de preparación.",
                   ]}
                   faqs={[
                     {
@@ -344,8 +344,8 @@ export function AppContent() {
                 <SeoLanding
                   path="/mantas-personalizadas-eventos"
                   h1="Mantas personalizadas para eventos y casamientos"
-                  title="Mantas personalizadas para eventos y casamientos | Sucupam"
-                  description="Mantas personalizadas para eventos y casamientos. Presentadas enrolladas con cinta y tarjeta personalizada para regalar a tus invitados."
+                  title="Mantas personalizadas para casamientos y eventos | Sucupam"
+                  description="Mantas polares de 1,20 x 0,80 m enrolladas con cinta y tarjeta con nombres y fecha. Souvenir para casamientos y eventos al aire libre. Envíos a todo el país."
                   heroImage="https://res.cloudinary.com/dyaun9c0q/image/upload/v1774488189/portada_mantas_mno1nu.webp"
                   intro="Mantas para eventos presentadas como souvenir, enrolladas con cinta y tarjeta personalizada con los datos y el diseño de la celebración."
                   paragraphs={[

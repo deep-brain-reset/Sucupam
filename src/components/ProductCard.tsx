@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, Eye, X, Sparkles, Heart, Palette, MessageCircle } from "lucide-react";
 import { Product } from "../data";
-import { whatsappUrl } from "../whatsapp";
+import { productInquiryText, whatsappUrl } from "../whatsapp";
 
 interface ProductCardProps {
   product: Product;
@@ -52,7 +52,7 @@ export function ProductCard({ product }: ProductCardProps) {
   const badges = getBadges(product.slug);
 
   const whatsappLink = whatsappUrl(
-    `Hola Sucupam! Quiero consultar por este producto: "${product.name}" (https://sucupam.com/producto/${product.slug}). ¿Me pasan precio y mínimo para mi evento?`
+    productInquiryText(product.name, `https://sucupam.com/producto/${product.slug}`)
   );
 
   return (
@@ -85,7 +85,7 @@ export function ProductCard({ product }: ProductCardProps) {
         <div className="block overflow-hidden relative aspect-[4/5] bg-brand-accent/10">
           <img
             src={displayImage}
-            alt={product.name}
+            alt={product.imageAlts?.[displayImage] ?? product.name}
             className="w-full h-full object-contain p-2"
             loading="lazy"
             referrerPolicy="no-referrer"
@@ -196,7 +196,7 @@ export function ProductCard({ product }: ProductCardProps) {
               <div className="relative aspect-square md:aspect-auto md:h-full min-h-[300px] bg-brand-accent/20">
                 <img
                   src={displayImage}
-                  alt={product.name}
+                  alt={product.imageAlts?.[displayImage] ?? product.name}
                   className="w-full h-full object-contain"
                   referrerPolicy="no-referrer"
                   onError={handleImageError}

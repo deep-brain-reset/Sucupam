@@ -30,6 +30,8 @@ export interface Product {
   isPrensa?: boolean;
   price: string;
   schemaPrice: string;
+  /** Texto alternativo descriptivo por URL de imagen (portada y galería). */
+  imageAlts?: Record<string, string>;
 }
 
 export interface BlogPost {
@@ -111,8 +113,17 @@ Usos: Ideales para bodas al aire libre, ceremonias en iglesias, eventos nocturno
         "https://res.cloudinary.com/dw4k14vmn/image/upload/v1790959638/sucupam/drive-gallery/mantas/1pPu8XYfKbk1G33naSJyNLAO28JJ6ZfRz.png",
         "https://res.cloudinary.com/dw4k14vmn/image/upload/v1790959642/sucupam/drive-gallery/mantas/1cj9HIjOQjg7NrH8T_7KBJX6NBGlHQNgZ.png"
     ],
-    metaTitle: "Mantas Polares Personalizadas para Souvenirs | Sucupam",
-    metaDescription: "Mantas personalizadas de 1.20x0.80m para bodas y eventos. El souvenir más cálido y original de Argentina.",
+    metaTitle: "Mantas polares personalizadas para souvenirs | Sucupam",
+    metaDescription: "Manta polar de 1,20 x 0,80 m enrollada con cinta y tarjeta personalizada. Souvenir para casamientos de otoño e invierno y eventos al aire libre.",
+    imageAlts: {
+      "https://res.cloudinary.com/dyaun9c0q/image/upload/v1774488189/portada_mantas_mno1nu.webp": "Mantas polares personalizadas enrolladas en crema, rosa y gris, con tarjeta, en una mesa de souvenirs al aire libre",
+      "https://res.cloudinary.com/dw4k14vmn/image/upload/v1790959343/sucupam/drive-gallery/mantas/10YUJw6wtKqIHemAcH_g_w8CJw6WRMA4_.jpg": "Mantas color crema enrolladas con tarjeta personalizada, en canastas sobre una mesa de souvenirs",
+      "https://res.cloudinary.com/dw4k14vmn/image/upload/v1790959346/sucupam/drive-gallery/mantas/1-xhGEtTiRdLOGP7eOGf2T3r8Lh3IDD52.jpg": "Mantas enrolladas en gris, verde y crema sobre las sillas de una ceremonia al aire libre",
+      "https://res.cloudinary.com/dw4k14vmn/image/upload/v1790959351/sucupam/drive-gallery/mantas/1-sHGcNYlwWpR6GXaOAjv86aQx_NgLzKo.jpg": "Mantas color crema atadas con cinta sobre una mesa con velas",
+      "https://res.cloudinary.com/dw4k14vmn/image/upload/v1790959355/sucupam/drive-gallery/mantas/1-gAUgGeYxUppKSAKRvGHFTPsxS5shfqa.jpg": "Mantas negras enrolladas con etiqueta personalizada, en canasta de mimbre y cajón de madera",
+      "https://res.cloudinary.com/dw4k14vmn/image/upload/v1790959638/sucupam/drive-gallery/mantas/1pPu8XYfKbk1G33naSJyNLAO28JJ6ZfRz.png": "Mesa de souvenirs con mantas color crema enrolladas y flores secas",
+      "https://res.cloudinary.com/dw4k14vmn/image/upload/v1790959642/sucupam/drive-gallery/mantas/1cj9HIjOQjg7NrH8T_7KBJX6NBGlHQNgZ.png": "Mantas color crema apiladas sobre una mesa blanca con luces de fondo"
+    },
     price: "Presupuesto a medida según cantidad",
     schemaPrice: "8500"
   },
@@ -202,8 +213,19 @@ Son prácticos, elegantes y una opción económica para sorprender a tus invitad
         "https://res.cloudinary.com/dw4k14vmn/image/upload/v1790959458/sucupam/drive-gallery/abanicos/10-D50UtwoGRZsCZENUG4wRnVdxCPkNKU.jpg",
         "https://res.cloudinary.com/dw4k14vmn/image/upload/v1790959718/sucupam/drive-gallery/abanicos/10trpF10eLpGphZD45GiF0iMrBiy3cZuq.png"
     ],
-    metaTitle: "Abanicos Personalizados para Eventos | Sucupam",
-    metaDescription: "Abanicos de papel personalizados para bodas y 15 años. El souvenir ideal para eventos al aire libre en Argentina.",
+    metaTitle: "Abanicos de papel personalizados para souvenirs | Sucupam",
+    metaDescription: "Abanicos de papel plegables personalizados con nombres, fecha y diseño a elección para casamientos, 15 años y comuniones. Envíos a todo el país.",
+    imageAlts: {
+      "https://i.ibb.co/RpdSL657/4.jpg": "Abanico de papel plegable personalizado para primera comunión, con flores rosadas y nombre",
+      "https://res.cloudinary.com/dw4k14vmn/image/upload/v1791549582/sucupam/gallery-restored/10Do_qdlUA9J2OB1wUoI2YSbHwxrAkVQ2.jpg": "Canasta de mimbre con abanicos de papel personalizados para entregar a los invitados",
+      "https://res.cloudinary.com/dw4k14vmn/image/upload/v1791549594/sucupam/gallery-restored/108LTngbZeW1Cn8Qi6V_BhQIiag_FJWMY.jpg": "Abanico de papel blanco personalizado con diseño floral rosa y moño",
+      "https://res.cloudinary.com/dw4k14vmn/image/upload/v1791549598/sucupam/gallery-restored/107qi4ZsGK9DIULEnoq28Y312trRtuM31.jpg": "Abanicos de papel personalizados con hojas verdes y mango de madera con moño",
+      "https://res.cloudinary.com/dw4k14vmn/image/upload/v1791549601/sucupam/gallery-restored/106J1rzYcUH3LHjuXjMDAiBEW1CU7VHap.jpg": "Abanicos de papel personalizados con ramas en azul y terracota, junto a flores blancas",
+      "https://res.cloudinary.com/dw4k14vmn/image/upload/v1791549606/sucupam/gallery-restored/10256pzulzG_403zZpGHQpW7zP4CUUo2n.jpg": "Abanicos de papel con flores rosadas sobre una bandeja para la mesa de souvenirs",
+      "https://res.cloudinary.com/dw4k14vmn/image/upload/v1790959453/sucupam/drive-gallery/abanicos/10021Jwc3U0-cxANGIXFga_owAkbnrHYl.png": "Dos abanicos de papel personalizados con rosas y cintas en verde y rosa",
+      "https://res.cloudinary.com/dw4k14vmn/image/upload/v1790959458/sucupam/drive-gallery/abanicos/10-D50UtwoGRZsCZENUG4wRnVdxCPkNKU.jpg": "Abanico de papel blanco personalizado junto a un arreglo de flores secas",
+      "https://res.cloudinary.com/dw4k14vmn/image/upload/v1790959718/sucupam/drive-gallery/abanicos/10trpF10eLpGphZD45GiF0iMrBiy3cZuq.png": "Abanico de papel con diseño en acuarela azul junto a la papelería de una boda"
+    },
     price: "Presupuesto a medida según cantidad",
     schemaPrice: "2200"
   },
@@ -228,8 +250,14 @@ Presentación cuidada y lista para entregar a tus invitados.`,
         "https://res.cloudinary.com/dw4k14vmn/image/upload/v1790959709/sucupam/drive-gallery/paletas/1FBP2nEUqgC9AHZqUSLWxuYDHMA6YFQHi.png",
         "https://res.cloudinary.com/dw4k14vmn/image/upload/v1790959713/sucupam/drive-gallery/paletas/1AgQLzFfMIA5AWCyI8fR_5BKMhvbRv0DH.png"
     ],
-    metaTitle: "Abanicos Paleta Personalizados | Sucupam Argentina",
-    metaDescription: "Abanicos tipo paleta con palitos de madera y diseño rústico. El souvenir ideal para bautismos y bodas campestres.",
+    metaTitle: "Abanicos paleta personalizados con mango de madera | Sucupam",
+    metaDescription: "Abanicos paleta de 10 x 20,5 cm, doble faz, con mango de madera y diseño a medida para casamientos, 15 años y comuniones. Envíos a todo el país.",
+    imageAlts: {
+      "https://res.cloudinary.com/dw4k14vmn/image/upload/v1790959693/sucupam/drive-gallery/paletas/1TLX2R8vr7vUR3wFZwx3gsgLg3-TjouIv.jpg": "Abanicos paleta personalizados de bienvenida a la boda, con flores en tonos durazno y azul",
+      "https://res.cloudinary.com/dw4k14vmn/image/upload/v1790959705/sucupam/drive-gallery/paletas/1_mTqFIvHowOH3loygKHYdh0RRCIk5N_Y.png": "Abanicos paleta para fiesta de 15 con nombre e itinerario de la noche, diseño floral rosa",
+      "https://res.cloudinary.com/dw4k14vmn/image/upload/v1790959709/sucupam/drive-gallery/paletas/1FBP2nEUqgC9AHZqUSLWxuYDHMA6YFQHi.png": "Abanicos paleta con el programa de la boda y corona de hojas verdes, junto a una canasta",
+      "https://res.cloudinary.com/dw4k14vmn/image/upload/v1790959713/sucupam/drive-gallery/paletas/1AgQLzFfMIA5AWCyI8fR_5BKMhvbRv0DH.png": "Abanicos paleta de bienvenida con flores coral sobre una bandeja plateada con moño"
+    },
     price: "Presupuesto a medida según cantidad",
     schemaPrice: "2000"
   },

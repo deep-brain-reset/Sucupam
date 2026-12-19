@@ -6,7 +6,7 @@ import { SchemaMarkup } from "../components/SchemaMarkup";
 import { ProductCard } from "../components/ProductCard";
 import { products } from "../data";
 import { ProductGallery } from "../components/ProductGallery";
-import { whatsappUrl } from "../whatsapp";
+import { productInquiryText, whatsappUrl } from "../whatsapp";
 
 export function ProductDetail() {
   const { productSlug } = useParams<{ productSlug: string }>();
@@ -86,7 +86,7 @@ export function ProductDetail() {
   const features = getFeatures(product.slug);
 
   const whatsappLink = whatsappUrl(
-    `Hola Sucupam! Quiero consultar por este producto: "${product.name}" (https://sucupam.com/producto/${product.slug}). ¿Me pasan precio y mínimo para mi evento?`
+    productInquiryText(product.name, `https://sucupam.com/producto/${product.slug}`)
   );
 
   return (
@@ -161,7 +161,7 @@ export function ProductDetail() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
             {/* Visuals Gallery Panel - Span 6 */}
             <div className="lg:col-span-6">
-              <ProductGallery key={product.slug} name={product.name}
+              <ProductGallery key={product.slug} name={product.name} alts={product.imageAlts}
                 images={[product.coverImageUrl, ...product.galleryImageUrls]} />
             </div>
 
