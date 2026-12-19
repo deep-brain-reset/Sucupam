@@ -20,7 +20,7 @@ function GalleryImage({ src, alt, className, thumbnail = false, onZoom }: { src:
     className={className} onClick={onZoom} decoding="async" onError={() => setFailed(true)} />;
 }
 
-export function ProductGallery({ name, images }: { name: string; images: string[] }) {
+export function ProductGallery({ name, images, alts }: { name: string; images: string[]; alts?: Record<string, string> }) {
   const [selected, setSelected] = useState(0);
   const [open, setOpen] = useState(false);
   const dialogRef = useRef<HTMLDialogElement>(null);
@@ -44,7 +44,7 @@ export function ProductGallery({ name, images }: { name: string; images: string[
 
   if (!gallery.length) return <p>No hay fotos disponibles para este producto.</p>;
 
-  const imageAlt = `${name}, imagen ${index + 1} de ${gallery.length}`;
+  const imageAlt = alts?.[gallery[index]] ?? `${name}, imagen ${index + 1} de ${gallery.length}`;
   const navigation = (lightbox = false) => (
     <div className={`flex shrink-0 items-center justify-center gap-4 p-3 ${lightbox ? 'text-white' : 'text-brand-dark'}`}>
       <button type="button" onClick={() => move(-1)} disabled={gallery.length < 2}
@@ -76,7 +76,7 @@ export function ProductGallery({ name, images }: { name: string; images: string[
       <div className="grid grid-cols-3 gap-3 sm:grid-cols-4" aria-label="Elegí una imagen de la galería">
         {gallery.map((url, i) => (
           <div key={url} className={`relative aspect-square rounded-xl border bg-white p-1 ${index === i ? 'border-brand-primary ring-2 ring-brand-primary/40' : 'border-brand-accent'}`}>
-            <GalleryImage thumbnail src={url} alt={`${name}, miniatura ${i + 1}`} className="h-full w-full object-contain" />
+            <GalleryImage thumbnail src={url} alt={alts?.[url] ?? `${name}, miniatura ${i + 1}`} className="h-full w-full object-contain" />
             <button type="button" onClick={() => setSelected(i)} aria-label={`Ver imagen ${i + 1} de ${gallery.length}`}
               aria-pressed={index === i} className="absolute inset-0 rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-primary" />
           </div>
