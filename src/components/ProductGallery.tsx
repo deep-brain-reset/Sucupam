@@ -1,7 +1,9 @@
 import { useEffect, useRef, useState } from "react";
+import { optimizedImage } from "../imageUrl";
 import { ChevronLeft, ChevronRight, Maximize2, X } from "lucide-react";
 
-function GalleryImage({ src, alt, className, thumbnail = false, onZoom }: { src: string; alt: string; className: string; thumbnail?: boolean; onZoom?: () => void }) {
+function GalleryImage({ src: original, alt, className, thumbnail = false, onZoom }: { src: string; alt: string; className: string; thumbnail?: boolean; onZoom?: () => void }) {
+  const src = optimizedImage(original, thumbnail ? 200 : 1000);
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
 

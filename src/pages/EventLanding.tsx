@@ -3,6 +3,7 @@ import { SEO } from "../components/SEO";
 import { SchemaMarkup } from "../components/SchemaMarkup";
 import { ProductCard } from "../components/ProductCard";
 import { eventCategories, products } from "../data";
+import { optimizedImage } from "../imageUrl";
 
 interface EventLandingProps {
   overrideEventSlug?: string;
@@ -91,7 +92,7 @@ export function EventLanding({ overrideEventSlug }: EventLandingProps) {
       <section className="relative py-28 md:py-36 bg-brand-ink text-white overflow-hidden fade-in">
         {category.heroImage && (
           <img
-            src={category.heroImage}
+            src={optimizedImage(category.heroImage, 1600)}
             alt={category.name}
             className="absolute inset-0 w-full h-full object-cover opacity-35"
             referrerPolicy="no-referrer"

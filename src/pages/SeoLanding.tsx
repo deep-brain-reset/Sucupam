@@ -6,6 +6,7 @@ import { ProductCard } from "../components/ProductCard";
 import { products } from "../data";
 import { HelpCircle } from "lucide-react";
 import { productInquiryText, whatsappUrl } from "../whatsapp";
+import { optimizedImage } from "../imageUrl";
 
 interface SeoLandingProps {
   path: string;
@@ -135,7 +136,7 @@ export function SeoLanding({
 
       <header className="relative overflow-hidden bg-[#5F5A57] py-20 text-white lg:py-28">
         <img
-          src={heroImage}
+          src={optimizedImage(heroImage, 1600)}
           alt={h1}
           width={1600}
           height={900}
@@ -199,7 +200,7 @@ export function SeoLanding({
                     aria-label={`Ver producto relacionado: ${image.alt}`}
                   >
                     <img
-                      src={image.src}
+                      src={optimizedImage(image.src, 600)}
                       alt={image.alt}
                       width={800}
                       height={800}

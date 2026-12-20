@@ -138,10 +138,10 @@ Usos: Ideales para bodas al aire libre, ceremonias en iglesias, eventos nocturno
     longDescription: `El Souvenir Perfecto para Cualquier Ocasión!
 Un recuerdo original, divertido y práctico que se adapta a cualquier evento. Esta valijita es la solución ideal para crear kits temáticos y regalos memorables, añadiendo un toque completamente personalizable a tu celebración.
 
-Usos Son perfectas para:
-- Bodas and Fiestas de Adultos: Como Kit Anti-Resaca o Kit de Supervivencia para la pista de baile.
+Usos: son perfectas para:
+- Bodas y fiestas de adultos: Como Kit Anti-Resaca o Kit de Supervivencia para la pista de baile.
 - Cumpleaños y Regalos: Llénalas de golosinas, maquillaje, o pequeños detalles.
-- Bautismos y Eventos Infantiles: Funcionan como dulceros originals o Kit de Primeros Dientes.
+- Bautismos y Eventos Infantiles: Funcionan como dulceros originales o Kit de Primeros Dientes.
 - Eventos Empresariales: Ideales para muestras de producto o bienvenida.
 
 Características y Calidad:
