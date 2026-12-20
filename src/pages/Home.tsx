@@ -7,6 +7,7 @@ import { ProductCard } from "../components/ProductCard";
 import { products, blogPosts } from "../data";
 import { Sparkles, MessageCircle, ArrowRight, Heart, Calendar, Star, CheckCircle, Package, Send, HelpCircle, ChevronRight } from "lucide-react";
 import { whatsappUrl } from "../whatsapp";
+import { optimizedImage } from "../imageUrl";
 
 export function Home() {
   const [activeCategory, setActiveCategory] = useState("todos");
@@ -277,7 +278,7 @@ export function Home() {
                   </svg>
 
                   <img
-                    src="https://res.cloudinary.com/dyaun9c0q/image/upload/v1774488189/portada_mantas_mno1nu.webp"
+                    src={optimizedImage("https://res.cloudinary.com/dyaun9c0q/image/upload/v1774488189/portada_mantas_mno1nu.webp", 900)}
                     alt="Mantas premium personalizadas Sucupam"
                     className="w-full h-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-118"
                     referrerPolicy="no-referrer"
@@ -574,7 +575,7 @@ export function Home() {
                   className="group block relative aspect-square rounded-2xl overflow-hidden border border-brand-accent/10 shadow-sm transition-all duration-500 hover:border-brand-gold hover:shadow-[0_0_0_1.5px_#C5A880,_0_15px_30px_-5px_rgba(197,168,128,0.3)] max-w-[200px] mx-auto"
                 >
                   <img
-                    src={m.url}
+                    src={optimizedImage(m.url, 400)}
                     alt="Colecciones artesanales premium Sucupam"
                     className="w-full h-full object-cover transition-transform duration-[1200ms] cubic-bezier(0.16,1,0.3,1) group-hover:scale-120"
                     loading="lazy"

@@ -7,6 +7,7 @@ import { categoryCustomContent } from "../categoryContent";
 import { products, Product, landingBody, landingFaqs } from "../data";
 import { HelpCircle, Sparkles, User, Calendar, ShieldCheck, Heart } from "lucide-react";
 import { whatsappUrl } from "../whatsapp";
+import { optimizedImage } from "../imageUrl";
 
 interface CategoryLandingProps {
   slug: string;
@@ -156,7 +157,7 @@ export function CategoryLanding({
       {/* Hero Header */}
       <header className="relative py-20 lg:py-28 bg-[#5F5A57] text-white fade-in overflow-hidden">
         <img
-          src={heroImage}
+          src={optimizedImage(heroImage, 1600)}
           alt={h1}
           width={1600}
           height={900}

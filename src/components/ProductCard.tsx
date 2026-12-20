@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { ArrowRight, Eye, X, Sparkles, Heart, Palette, MessageCircle } from "lucide-react";
 import { Product } from "../data";
 import { productInquiryText, whatsappUrl } from "../whatsapp";
+import { optimizedImage } from "../imageUrl";
 
 interface ProductCardProps {
   product: Product;
@@ -84,7 +85,7 @@ export function ProductCard({ product }: ProductCardProps) {
         {/* Image Frame */}
         <div className="block overflow-hidden relative aspect-[4/5] bg-brand-accent/10">
           <img
-            src={displayImage}
+            src={optimizedImage(displayImage, 600)}
             alt={product.imageAlts?.[displayImage] ?? product.name}
             className="w-full h-full object-contain p-2"
             loading="lazy"
@@ -195,7 +196,7 @@ export function ProductCard({ product }: ProductCardProps) {
               {/* Image Section */}
               <div className="relative aspect-square md:aspect-auto md:h-full min-h-[300px] bg-brand-accent/20">
                 <img
-                  src={displayImage}
+                  src={optimizedImage(displayImage, 900)}
                   alt={product.imageAlts?.[displayImage] ?? product.name}
                   className="w-full h-full object-contain"
                   referrerPolicy="no-referrer"
